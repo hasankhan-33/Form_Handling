@@ -76,9 +76,38 @@
   </div>
 </div>
 
-                <td><button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                <td><button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#delete<?php echo $value['id'];?>">
   Delete
 </button></td>
+
+
+              
+<!--Delete Modal -->
+<div class="modal fade" id="delete<?php echo $value['id'];?>" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+    <form action="code.php" method="post">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+              Do you really want to delete this?
+              <input type="hidden" name='id' class='form-control' name="id" value='<?php echo $value['id'];?>'>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="submit" class="btn btn-danger" name='delete'>Delete</button>
+      </div>
+
+      </form>
+    </div>
+  </div>
+</div>
+
+
                 </tr>
                 <?php
              }

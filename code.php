@@ -53,6 +53,21 @@ if(isset($_POST['update'])){
 }
 
 
+// delete data 
+
+    if(isset($_POST['delete'])){
+
+        $id = $_POST['id'];
+
+        $delete = mysqli_query($con, "DELETE FROM register WHERE id = '$id' ");
+
+        if($delete){
+             echo "<script>
+        alert('data deleted successfully');
+        location.assign('fetch.php')
+        </script>";
+        }
+    }
 
 
 ?>

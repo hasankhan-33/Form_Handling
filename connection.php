@@ -1,5 +1,5 @@
 <?php
 
-$con = mysqli_connect("localhost", "root", "", "form_handling");
+$con = mysqli_connect("localhost", "root", "", "file_uploading");
 
 ?>
